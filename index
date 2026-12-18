@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#10111b">
+    <title>Unblocked Games</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+    <a href="#" class="logo">UNBLOCKED<span>GAMES</span></a>
+    <span class="status">● ONLINE</span>
+</header>
+
+<main>
+    <section class="welcome">
+        <h1>Play. Relax. Repeat.</h1>
+        <p>Your games, all in one place.</p>
+    </section>
+
+    <section class="layout">
+        <aside class="sidebar">
+            <h3>GAMES</h3>
+            <div id="game-list"></div>
+        </aside>
+
+        <section class="game-section">
+            <div class="game-header">
+                <div>
+                    <h2 id="game-title">Select a game</h2>
+                    <p id="game-description">Choose something to play.</p>
+                </div>
+                <button id="fullscreen-btn">⛶ Fullscreen</button>
+            </div>
+
+            <div class="game-container">
+                <div id="loading">
+                    Select a game to get started!
+                </div>
+
+                <iframe
+                    id="game-frame"
+                    title="Game player"
+                    allow="fullscreen; autoplay; gamepad"
+                    allowfullscreen
+                    hidden>
+                </iframe>
+            </div>
+
+            <div class="game-footer">
+                <span>UNBLOCKED GAMES</span>
+                <span>Have fun!</span>
+            </div>
+        </section>
+    </section>
+</main>
+
+<footer>
+    <p>Unblocked Games &copy; 2026</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
